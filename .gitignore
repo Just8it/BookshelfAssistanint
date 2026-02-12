@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+ios/
+android/
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# Local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Development Assistants & Research
+.agent/
+context7/
+openlibrary_docs/
+openlibrary_api_details.json
+openlibrary_apis.json
+merge_apis.py
+next-prompt.md
+queue/
+shelfie/test-ol.js
+shelfie_design.md
+project_overview.md
+SITE.md
+DESIGN.md
+
+# Media
+*.jpg
+*.jpeg
+*.png
+# Keep debug images as requested
+!IMG_20260208_161028115.jpg
+!shelfie/assets/debug-bookshelf.jpg
